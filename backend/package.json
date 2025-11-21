@@ -12,8 +12,8 @@
     "test:coverage": "jest --coverage"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "TPT Solutions",
+  "license": "MIT",
   "dependencies": {
     "@types/bcryptjs": "^2.4.6",
     "@types/express": "^5.0.5",
